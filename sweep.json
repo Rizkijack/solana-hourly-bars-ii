@@ -1,0 +1,30 @@
+[
+ {
+  "name": "final (minHold8, pullback -50, regime off 50%)",
+  "params": {}
+ },
+ {
+  "name": "always full exposure (regime off 100%)",
+  "params": {
+   "regimeOffBps": 10000
+  }
+ },
+ {
+  "name": "half position weight",
+  "params": {
+   "maxWeightBps": 1250
+  }
+ },
+ {
+  "name": "fast exits (minHold 0)",
+  "params": {
+   "minHoldBars": 0
+  }
+ },
+ {
+  "name": "no pullback filter",
+  "params": {
+   "entryPullbackBps": 10000
+  }
+ }
+]
