@@ -1,0 +1,11 @@
+node_modules/
+__pycache__/
+*.pyc
+*.pid
+*.log
+transcripts.tar.gz
+makefun-keypair.json
+wallet.json
+state/
+out/
+.makefun/credentials
